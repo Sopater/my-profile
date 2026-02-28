@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sopater Siringoringo | Portfolio Kece</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/simple-icons-font@v13/font/simple-icons.min.css"
+    />
+  </head>
+
+  <body
+    class="bg-slate-900 text-slate-200 overflow-x-hidden font-sans text-sm md:text-base"
+  >
+    <div
+      id="loader"
+      class="fixed inset-0 z-[100] bg-slate-950 flex items-center justify-center transition-opacity duration-500"
+    >
+      <div class="text-center">
+        <h1
+          class="text-2xl text-green-500 font-bold animate-pulse tracking-widest"
+        >
+          PITER.DEV
+        </h1>
+        <div class="w-48 h-1 bg-slate-800 mt-4 rounded-full overflow-hidden">
+          <div
+            class="h-full bg-green-500 animate-[loading_2s_ease-in-out] w-full"
+          ></div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="fixed top-0 w-full z-50 glass border-b border-white/5">
+      <div
+        class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <span class="font-bold text-green-500 tracking-tighter text-xl"
+          >PITER.</span
+        >
+        <div class="flex gap-4 md:gap-8 text-xs md:text-sm font-medium">
+          <a href="#about" class="hover:text-green-400 transition"
+            >Tentang Gue</a
+          >
+          <a href="#projects" class="hover:text-green-400 transition">Karya</a>
+          <a href="#skills" class="hover:text-green-400 transition">Skill</a>
+          <a href="#contact" class="hover:text-green-400 transition">Kontak</a>
+        </div>
+      </div>
+    </nav>
+
+    <section
+      class="relative h-screen flex items-center justify-center text-center overflow-hidden"
+    >
+      <div class="absolute inset-0 z-0">
+        <img
+          id="parallax"
+          src="foto.jpg"
+          class="w-full h-full object-cover scale-110 brightness-[0.3]"
+          alt="Profile"
+        />
+      </div>
+      <div class="relative z-10 px-6">
+        <div
+          class="mb-4 inline-block px-4 py-1 rounded-full border border-green-500/30 bg-green-500/10 text-green-400 text-[10px] font-bold tracking-widest uppercase"
+        >
+          Gaskeun Kolaborasi!
+        </div>
+        <h1
+          class="text-5xl md:text-7xl font-extrabold tracking-tight text-white leading-tight"
+        >
+          Gue<span id="typing" class="text-green-500"></span>
+        </h1>
+        <p
+          class="mt-6 text-slate-400 text-lg md:text-xl max-w-2xl mx-auto font-light italic"
+        >
+          Driver Gojek <span class="mx-2 text-slate-700">•</span> Mahasiswa IT
+          <span class="mx-2 text-slate-700">•</span> Pejuang Kode
+        </p>
+        <div class="mt-10 flex flex-col md:flex-row gap-4 justify-center">
+          <a
+            href="#projects"
+            class="px-8 py-4 bg-green-600 hover:bg-green-500 text-white rounded-full font-bold transition shadow-lg shadow-green-900/20"
+            >Lihat Karya</a
+          >
+          <a
+            href="#contact"
+            class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-full font-bold transition border border-slate-700"
+            >Ajak Ngopi</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="about"
+      class="reveal min-h-screen flex items-center py-24 bg-slate-800/30"
+    >
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h2
+          class="text-sm font-bold text-green-500 tracking-[0.3em] uppercase mb-4"
+        >
+          Cerita Singkat
+        </h2>
+        <h3 class="text-4xl font-bold text-white mb-8">Siapa Sih Gue?</h3>
+        <div
+          class="text-slate-400 leading-relaxed text-lg space-y-6 text-justify md:text-center"
+        >
+          <p>
+            Halo! Nama lengkap gue
+            <span class="text-white font-semibold">Sopater Siringoringo</span>,
+            tapi panggil aja
+            <span
+              class="text-green-500 font-bold underline decoration-green-500/30 underline-offset-4"
+              >Piter</span
+            >. Sekarang lagi enjoy jalanin hidup di tiga dunia yang beda banget
+            tapi seru.
+          </p>
+          <p>
+            Di jalanan gue
+            <span class="text-green-500 font-medium">Driver Gojek</span>, di HP
+            gue <span class="text-green-500 font-medium">Content Creator</span>,
+            dan di kampus gue mahasiswa
+            <span class="text-green-500 font-medium">Teknik Informatika</span>.
+          </p>
+          <p class="italic text-slate-300">
+            "Tetep ngegas cari cuan di aspal tanpa ninggalin mimpi di dunia IT."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="projects"
+      class="reveal min-h-screen flex items-center py-24 px-6"
+    >
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+          <h2
+            class="text-sm font-bold text-green-500 tracking-[0.3em] uppercase mb-4"
+          >
+            Hasil Kodingan
+          </h2>
+          <h3 class="text-4xl font-bold text-white">Project Pilihan</h3>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-8">
+          <div
+            class="bg-slate-800 rounded-3xl p-8 border border-slate-700 hover:border-green-500/50 group transition-all duration-500"
+          >
+            <div class="flex justify-between items-start mb-6 text-white">
+              <div class="p-4 bg-green-500/10 rounded-2xl text-green-500">
+                <i class="si si-code text-2xl"></i>
+              </div>
+              <span
+                class="text-[10px] font-bold py-1 px-3 bg-slate-900 rounded-full text-slate-500 border border-slate-700"
+                >TERBARU!</span
+              >
+            </div>
+            <h3
+              class="text-2xl font-bold text-white mb-2 group-hover:text-green-400 transition"
+            >
+              Ojol Finance
+            </h3>
+            <p
+              class="text-xs font-mono text-green-600 mb-6 uppercase italic font-bold"
+            >
+              Dibantu AI Biar Paten
+            </p>
+            <p class="text-slate-400 text-sm mb-6 leading-relaxed">
+              Aplikasi nyatet duit harian khusus driver ojol. Biar ketahuan
+              narik seharian dapet bersih berapa.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-8">
+              <span
+                class="px-3 py-1 bg-slate-900 text-[10px] text-slate-400 rounded-md border border-slate-700"
+                >PHP NATIVE</span
+              >
+              <span
+                class="px-3 py-1 bg-slate-900 text-[10px] text-slate-400 rounded-md border border-slate-700"
+                >MYSQL</span
+              >
+            </div>
+            <a
+              href="https://github.com/Sopater27/ojol-finance"
+              target="_blank"
+              class="text-white font-bold text-sm hover:text-green-500 flex items-center gap-2"
+              >CEK GITHUB <span>→</span></a
+            >
+          </div>
+          <div
+            class="bg-slate-800/20 rounded-3xl p-8 border-2 border-dashed border-slate-700 flex items-center justify-center text-center"
+          >
+            <p class="text-slate-500 italic">Project baru lagi di-uplik...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="skills"
+      class="reveal min-h-screen flex items-center py-24 bg-slate-800/30"
+    >
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2
+            class="text-sm font-bold text-green-500 tracking-[0.3em] uppercase mb-4"
+          >
+            Senjata Gue
+          </h2>
+          <h3 class="text-4xl font-bold text-white">Tech Stack</h3>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
+          <div
+            class="skill-card glass p-8 rounded-3xl text-center group hover:-translate-y-2 transition-all"
+          >
+            <i
+              class="si si-html5 text-5xl mb-4 text-slate-500 group-hover:text-[#E34F26] transition-colors"
+            ></i>
+            <p class="text-xs font-bold text-slate-400 group-hover:text-white">
+              HTML5
+            </p>
+          </div>
+          <div
+            class="skill-card glass p-8 rounded-3xl text-center group hover:-translate-y-2 transition-all"
+          >
+            <i
+              class="si si-css3 text-5xl mb-4 text-slate-500 group-hover:text-[#1572B6] transition-colors"
+            ></i>
+            <p class="text-xs font-bold text-slate-400 group-hover:text-white">
+              CSS3
+            </p>
+          </div>
+          <div
+            class="skill-card glass p-8 rounded-3xl text-center group hover:-translate-y-2 transition-all"
+          >
+            <i
+              class="si si-bootstrap text-5xl mb-4 text-slate-500 group-hover:text-[#7952B3] transition-colors"
+            ></i>
+            <p class="text-xs font-bold text-slate-400 group-hover:text-white">
+              BOOTSTRAP
+            </p>
+          </div>
+          <div
+            class="skill-card glass p-8 rounded-3xl text-center group hover:-translate-y-2 transition-all"
+          >
+            <i
+              class="si si-javascript text-5xl mb-4 text-slate-500 group-hover:text-[#F7DF1E] transition-colors"
+            ></i>
+            <p class="text-xs font-bold text-slate-400 group-hover:text-white">
+              JAVASCRIPT
+            </p>
+          </div>
+          <div
+            class="skill-card glass p-8 rounded-3xl text-center group hover:-translate-y-2 transition-all"
+          >
+            <i
+              class="si si-php text-5xl mb-4 text-slate-500 group-hover:text-[#777BB4] transition-colors"
+            ></i>
+            <p class="text-xs font-bold text-slate-400 group-hover:text-white">
+              PHP
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal py-24 bg-slate-950 px-6">
+      <div class="max-w-6xl mx-auto text-center">
+        <h3 class="text-4xl font-bold text-white mb-12">Yuk, Kenalan!</h3>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+          <a
+            href="https://wa.me/6287872463661"
+            target="_blank"
+            class="p-8 glass rounded-3xl border border-white/5 hover:border-green-500/50 group transition-all"
+          >
+            <i
+              class="si si-whatsapp text-3xl mb-4 text-green-500 group-hover:scale-110 transition"
+            ></i>
+            <p class="text-white font-bold">WhatsApp</p>
+          </a>
+          <a
+            href="https://instagram.com/guepiterrrr"
+            target="_blank"
+            class="p-8 glass rounded-3xl border border-white/5 hover:border-pink-500/50 group transition-all"
+          >
+            <i
+              class="si si-instagram text-3xl mb-4 text-pink-500 group-hover:scale-110 transition"
+            ></i>
+            <p class="text-white font-bold">Instagram</p>
+          </a>
+          <a
+            href="https://tiktok.com/@peterrrr_27"
+            target="_blank"
+            class="p-8 glass rounded-3xl border border-white/5 hover:border-white/50 group transition-all"
+          >
+            <i
+              class="si si-tiktok text-3xl mb-4 text-white group-hover:scale-110 transition"
+            ></i>
+            <p class="text-white font-bold">TikTok</p>
+          </a>
+          <a
+            href="https://github.com/Sopater"
+            target="_blank"
+            class="p-8 glass rounded-3xl border border-white/5 hover:border-slate-400/50 group transition-all"
+          >
+            <i
+              class="si si-github text-3xl mb-4 text-white group-hover:scale-110 transition"
+            ></i>
+            <p class="text-white font-bold">GitHub</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="py-10 text-center text-slate-600 text-[10px] tracking-widest uppercase"
+    >
+      &copy; 2026 Sopater Siringoringo. Dibangun dengan Kopi & AI.
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      // Loader script sederhana
+      window.onload = () => {
+        setTimeout(() => {
+          document.getElementById("loader").style.opacity = "0";
+          setTimeout(
+            () => (document.getElementById("loader").style.display = "none"),
+            500,
+          );
+        }, 1500);
+      };
+    </script>
+  </body>
+</html>
